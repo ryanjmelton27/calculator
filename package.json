@@ -1,0 +1,12 @@
+{
+  "name": "sal-calculators",
+  "version": "1.0.0",
+  "description": "Actuarial calculator engine for Sal - Insurance premium and levy calculators for NZ market",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  }
+}
